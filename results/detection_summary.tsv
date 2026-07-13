@@ -1,0 +1,30 @@
+pool	taxon	group	role	resolution	n_reads	n_on_ref	dominant_ref	ref_len	scope	mean_depth	breadth_obs	breadth_exp	breadth_ratio	evenness	dedup_fragments	median_identity	error_floor	frac_below_floor	bimodality	jitter_start	jitter_end	dup_frac	median_softclip
+260610-MBTA_Da-NAS-P1	Rhinovirus A	enterovirus	target	species	53452	53451	LC699422.1	7142	full	20942.209	1.0	1.0	1.0	0.578	3518	0.9487	0.9486	0.054	0.286	0.0	0.0	0.472	9
+260610-MBTA_Da-NAS-P1	Rhinovirus C	enterovirus	target	species	24960	24937	MN369033.1	7120	full	10044.118	1.0	1.0	1.0	0.732	2036	0.9482	0.9486	0.048	0.355	0.0	0.0	0.591	10
+260610-MBTA_Da-NAS-P1	Rhinovirus B	enterovirus	target	species	592	399	EF173425.1	7215	full	206.189	0.6445	1.0	0.644	0.83	25	0.7923	0.9486	0.993	0.819	0.0	0.0	0.986	96
+260610-MBTA_Da-NAS-P2	Rhinovirus C	enterovirus	target	species	202	200	PX282769.1	7103	full	75.17	0.6016	1.0	0.602	0.785	18	0.9428	0.9436	0.084	0.715	0.0	0.0	0.968	10
+260610-MBTA_Da-NAS-P2	Rhinovirus A	enterovirus	target	species	121	121	LC699422.1	7142	full	35.945	0.3439	1.0	0.344	0.905	12	0.9438	0.9436	0.033	0.56	0.0	0.0	0.954	123
+260611-BC-NAS-P1	Rhinovirus C	enterovirus	target	species	1199	614	MN369038.1	7127	full	291.388	0.984	1.0	0.984	0.744	74	0.9372	0.9744	0.999	0.935	0.0	0.0	0.951	145
+260611-BC-NAS-P1	Rhinovirus A	enterovirus	target	species	1060	1054	PP187394.1	7148	full	349.024	0.9754	1.0	0.975	0.76	118	0.9745	0.9744	0.047	0.466	0.0	0.0	0.937	13
+260611-BC-NAS-P1	Betacoronavirus 1	coronavirus	target	species	3	2	NC_006213.1	30741	ORF1ab	0.0	0.0	0.0	nan	nan	2	0.9697	0.9744	0.333	nan	0.0	0.0	0.0	153
+260611-BC-NAS-P2	Rhinovirus B	enterovirus	target	species	38308	38308	MN212904.1	7221	full	18182.656	1.0	1.0	1.0	0.679	2854	0.9653	0.9673	0.061	0.563	0.0	0.0	0.677	11
+260611-BC-NAS-P2	Rhinovirus A	enterovirus	target	species	33213	31691	MW587063.1	7143	full	14826.666	0.9867	1.0	0.987	0.663	1907	0.9693	0.9673	0.074	0.922	0.0	0.0	0.66	16
+260611-BC-NAS-P2	Rhinovirus C	enterovirus	target	species	5	5	MN369033.1	7120	full	1.651	0.619	0.8082	0.766	0.776	5	0.9477	0.9673	1.0	nan	0.0	0.0	0.0	349
+260611-BC-NAS-P3	Rhinovirus A	enterovirus	target	species	24097	18780	ON311207.1	7141	full	8368.612	0.9672	1.0	0.967	0.688	1309	0.9632	0.9647	0.26	0.809	0.0	0.0	0.624	9
+260611-BC-NAS-P3	Rhinovirus B	enterovirus	target	species	3	2	MN212904.1	7221	full	0.632	0.4704	0.4686	1.004	0.832	2	0.965	0.9647	0.0	nan	0.0	0.0	0.0	1039
+260611-BC-NAS-P3	Rhinovirus C	enterovirus	target	species	3	3	MN369033.1	7120	full	1.001	0.5934	0.6324	0.938	0.872	3	0.952	0.9647	0.667	nan	0.0	0.0	0.0	99
+260613-MBTA_Ha-NAS-P1	Rhinovirus B	enterovirus	target	species	21854	21843	PV178350.1	7232	full	9643.012	0.9629	1.0	0.963	0.66	1543	0.9802	0.9807	0.052	0.514	0.0	0.0	0.648	10
+260613-MBTA_Ha-NAS-P1	Rhinovirus A	enterovirus	target	species	1973	1968	PX282732.1	7369	full	776.0	0.8836	1.0	0.884	0.86	148	0.9653	0.9807	0.894	0.478	0.0	0.0	0.936	13
+260623-MBTA_Ha-NAS-P1	Rhinovirus A	enterovirus	target	species	394592	312338	OP342726.1	7149	full	138368.543	0.9994	1.0	0.999	0.66	14898	0.8328	0.8311	0.06	0.153	0.0	0.0	0.364	14
+260623-MBTA_Ha-NAS-P1	Rhinovirus B	enterovirus	target	species	66	66	PX282756.1	7195	full	15.097	0.2313	1.0	0.231	0.989	6	0.98	0.8311	0.0	0.832	0.0	0.0	1.0	8
+260623-MBTA_Ha-NAS-P1	Betacoronavirus 1	coronavirus	target	species	4	4	ON554069.1	31104	ORF1ab	0.0	0.0	0.0	nan	nan	3	0.9766	0.8311	0.0	nan	0.0	0.0	0.0	124
+260623-MBTA_Ha-NAS-P1	Rhinovirus C	enterovirus	target	species	3	3	JF317015.1	7154	full	1.458	0.7305	0.7673	0.952	0.755	3	0.8267	0.8311	0.333	nan	0.0	0.0	0.0	179
+260623-MBTA_Ha-NAS-P2	Betacoronavirus 1	coronavirus	target	species	29320	25130	ON554069.1	31104	ORF1ab	3450.374	0.95	1.0	0.95	0.692	1327	0.9889	0.9897	0.17	0.593	0.0	0.0	0.932	10
+260623-MBTA_Ha-NAS-P2	Rhinovirus A	enterovirus	target	species	799	780	OL961547.1	7125	full	342.944	0.4441	1.0	0.444	0.996	33	0.8484	0.9897	1.0	0.56	0.0	0.0	0.976	6
+260624-Copl-NAS-P1	Rhinovirus A	enterovirus	target	species	34	11	OP342726.1	7149	full	5.201	0.9012	0.9945	0.906	0.774	11	0.8464	0.8338	0.029	0.817	0.0	0.0	0.0	140
+260624-Copl-NAS-P1	Betacoronavirus 1	coronavirus	target	species	5	4	ON554069.1	31104	ORF1ab	0.435	0.3118	0.353	0.883	0.829	3	0.9903	0.8338	0.0	nan	0.0	0.0	0.0	363
+260624-Copl-NAS-P1	Rhinovirus C	enterovirus	target	species	3	2	JF317015.1	7154	full	1.147	0.946	0.6824	1.386	0.862	2	0.8059	0.8338	0.667	nan	0.0	0.0	0.0	336
+260624-Copl-NAS-P2	Rhinovirus A	enterovirus	target	species	3773	3748	OP342718.1	7170	full	1534.352	0.8994	1.0	0.899	0.72	224	0.9434	0.9439	0.057	0.165	0.0	0.0	0.885	16
+260624-Copl-NAS-P2	Rhinovirus C	enterovirus	target	species	643	640	MK989751.1	7107	full	299.514	0.802	1.0	0.802	0.653	55	0.8295	0.9439	1.0	0.32	0.0	0.0	0.947	65
+260624-Copl-NAS-P2	Human coronavirus 229E	coronavirus	target	species	508	229	OZ373550.1	27319	ORF1ab	27.899	0.1225	1.0	0.123	0.999	9	0.9889	0.9439	0.012	0.816	0.0	0.0	1.0	13
+260624-Copl-NAS-P2	Human coronavirus HKU1	coronavirus	target	species	12	11	ON461779.1	29916	ORF1ab	1.177	0.1071	0.6919	0.155	1.0	2	0.9918	0.9439	0.0	0.622	0.0	0.0	1.0	0

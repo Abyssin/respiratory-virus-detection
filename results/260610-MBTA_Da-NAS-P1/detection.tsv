@@ -1,0 +1,4 @@
+pool	taxon	group	role	resolution	n_reads	n_on_ref	dominant_ref	ref_len	scope	mean_depth	breadth_obs	breadth_exp	breadth_ratio	evenness	dedup_fragments	median_identity	error_floor	frac_below_floor	bimodality	jitter_start	jitter_end	dup_frac	median_softclip
+260610-MBTA_Da-NAS-P1	Rhinovirus A	enterovirus	target	species	53452	53451	LC699422.1	7142	full	20942.209	1.0	1.0	1.0	0.578	3518	0.9487	0.9486	0.054	0.286	0.0	0.0	0.472	9
+260610-MBTA_Da-NAS-P1	Rhinovirus C	enterovirus	target	species	24960	24937	MN369033.1	7120	full	10044.118	1.0	1.0	1.0	0.732	2036	0.9482	0.9486	0.048	0.355	0.0	0.0	0.591	10
+260610-MBTA_Da-NAS-P1	Rhinovirus B	enterovirus	target	species	592	399	EF173425.1	7215	full	206.189	0.6445	1.0	0.644	0.83	25	0.7923	0.9486	0.993	0.819	0.0	0.0	0.986	96

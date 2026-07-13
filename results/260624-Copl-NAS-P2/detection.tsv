@@ -1,0 +1,5 @@
+pool	taxon	group	role	resolution	n_reads	n_on_ref	dominant_ref	ref_len	scope	mean_depth	breadth_obs	breadth_exp	breadth_ratio	evenness	dedup_fragments	median_identity	error_floor	frac_below_floor	bimodality	jitter_start	jitter_end	dup_frac	median_softclip
+260624-Copl-NAS-P2	Rhinovirus A	enterovirus	target	species	3773	3748	OP342718.1	7170	full	1534.352	0.8994	1.0	0.899	0.72	224	0.9434	0.9439	0.057	0.165	0.0	0.0	0.885	16
+260624-Copl-NAS-P2	Rhinovirus C	enterovirus	target	species	643	640	MK989751.1	7107	full	299.514	0.802	1.0	0.802	0.653	55	0.8295	0.9439	1.0	0.32	0.0	0.0	0.947	65
+260624-Copl-NAS-P2	Human coronavirus 229E	coronavirus	target	species	508	229	OZ373550.1	27319	ORF1ab	27.899	0.1225	1.0	0.123	0.999	9	0.9889	0.9439	0.012	0.816	0.0	0.0	1.0	13
+260624-Copl-NAS-P2	Human coronavirus HKU1	coronavirus	target	species	12	11	ON461779.1	29916	ORF1ab	1.177	0.1071	0.6919	0.155	1.0	2	0.9918	0.9439	0.0	0.622	0.0	0.0	1.0	0

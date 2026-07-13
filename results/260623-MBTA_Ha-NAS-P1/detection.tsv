@@ -1,0 +1,5 @@
+pool	taxon	group	role	resolution	n_reads	n_on_ref	dominant_ref	ref_len	scope	mean_depth	breadth_obs	breadth_exp	breadth_ratio	evenness	dedup_fragments	median_identity	error_floor	frac_below_floor	bimodality	jitter_start	jitter_end	dup_frac	median_softclip
+260623-MBTA_Ha-NAS-P1	Rhinovirus A	enterovirus	target	species	394592	312338	OP342726.1	7149	full	138368.543	0.9994	1.0	0.999	0.66	14898	0.8328	0.8311	0.06	0.153	0.0	0.0	0.364	14
+260623-MBTA_Ha-NAS-P1	Rhinovirus B	enterovirus	target	species	66	66	PX282756.1	7195	full	15.097	0.2313	1.0	0.231	0.989	6	0.98	0.8311	0.0	0.832	0.0	0.0	1.0	8
+260623-MBTA_Ha-NAS-P1	Betacoronavirus 1	coronavirus	target	species	4	4	ON554069.1	31104	ORF1ab	0.0	0.0	0.0	nan	nan	3	0.9766	0.8311	0.0	nan	0.0	0.0	0.0	124
+260623-MBTA_Ha-NAS-P1	Rhinovirus C	enterovirus	target	species	3	3	JF317015.1	7154	full	1.458	0.7305	0.7673	0.952	0.755	3	0.8267	0.8311	0.333	nan	0.0	0.0	0.0	179

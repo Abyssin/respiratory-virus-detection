@@ -1,0 +1,20 @@
+# Curated typing panels: a few reference sequences per subtype, mapped against
+# to call subtype below the species level (where LCA-to-species is the floor).
+#
+# group : which detected species this panel types
+# axis  : the typing dimension. Flu is per-segment, so HA reads set the H type and
+#         NA reads set the N type; the called subtype is H<x>N<y>. RSV/fluB use a
+#         single 'lineage' axis.
+# type  : the label assigned to reads whose best hit is one of these references.
+# query : NCBI nuccore query; cap sequences pulled (clustered lightly at build).
+#
+# group	axis	type	cap	query
+Influenza A virus	HA	H1	12	Influenza A virus[Organism] AND segment 4[Title] AND H1N1[Title] AND 1600:1800[SLEN]
+Influenza A virus	HA	H3	12	Influenza A virus[Organism] AND segment 4[Title] AND H3N2[Title] AND 1600:1800[SLEN]
+Influenza A virus	HA	H5	8	Influenza A virus[Organism] AND segment 4[Title] AND H5N1[Title] AND 1600:1800[SLEN]
+Influenza A virus	NA	N1	12	Influenza A virus[Organism] AND segment 6[Title] AND H1N1[Title] AND 1300:1500[SLEN]
+Influenza A virus	NA	N2	12	Influenza A virus[Organism] AND segment 6[Title] AND H3N2[Title] AND 1300:1500[SLEN]
+Influenza B virus	lineage	Victoria	10	Influenza B virus[Organism] AND segment 4[Title] AND ("B/Victoria"[Title] OR Victoria[All Fields]) AND 1700:1900[SLEN]
+Influenza B virus	lineage	Yamagata	10	Influenza B virus[Organism] AND segment 4[Title] AND ("B/Yamagata"[Title] OR Yamagata[All Fields]) AND 1700:1900[SLEN]
+Human orthopneumovirus	lineage	RSV-A	8	txid208893[Organism:exp] AND 14500:15500[SLEN]
+Human orthopneumovirus	lineage	RSV-B	8	txid208895[Organism:exp] AND 14500:15500[SLEN]

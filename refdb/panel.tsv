@@ -1,0 +1,43 @@
+# Curated respiratory virus panel for LCA-backed detection.
+# role:    target  = respiratory virus we want to detect
+#          control = non-respiratory near-relative, present only to give LCA
+#                    something to "grab onto" so target reads that are actually
+#                    from a relative don't get force-assigned to a target.
+# group:   coarse clade used for reporting / segment & ORF1ab handling.
+# organism = NCBI Taxonomy name; taxid is resolved at build time via E-utilities.
+# cap:     max GenBank sequences to pull for this taxon before clustering.
+#
+# role	group	organism	cap
+target	influenza	Influenza A virus	600
+target	influenza	Influenza B virus	400
+target	influenza	Influenza C virus	120
+target	coronavirus	Severe acute respiratory syndrome coronavirus 2	400
+target	coronavirus	Human coronavirus 229E	200
+target	coronavirus	Human coronavirus NL63	200
+target	coronavirus	Human coronavirus HKU1	200
+target	coronavirus	Betacoronavirus 1	200
+target	coronavirus	Middle East respiratory syndrome-related coronavirus	200
+target	pneumovirus	Human orthopneumovirus	400
+target	pneumovirus	Human metapneumovirus	300
+target	respirovirus	Human respirovirus 1	200
+target	respirovirus	Human respirovirus 3	200
+target	rubulavirus	Human orthorubulavirus 2	200
+target	rubulavirus	Human orthorubulavirus 4	200
+target	enterovirus	Rhinovirus A	300
+target	enterovirus	Rhinovirus B	200
+target	enterovirus	Rhinovirus C	200
+target	enterovirus	Enterovirus D	200
+target	adenovirus	Human mastadenovirus B	150
+target	adenovirus	Human mastadenovirus C	150
+target	adenovirus	Human mastadenovirus E	100
+target	parvovirus	Primate bocaparvovirus 1	150
+control	influenza	Influenza D virus	60
+control	coronavirus	Murine hepatitis virus	60
+control	pneumovirus	Bovine orthopneumovirus	60
+control	respirovirus	Bovine respirovirus 3	60
+control	rubulavirus	Mumps orthorubulavirus	60
+control	morbillivirus	Measles morbillivirus	60
+control	enterovirus	Enterovirus A	80
+control	enterovirus	Enterovirus B	80
+control	adenovirus	Human mastadenovirus D	80
+control	adenovirus	Human mastadenovirus F	60

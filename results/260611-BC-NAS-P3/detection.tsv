@@ -1,0 +1,4 @@
+pool	taxon	group	role	resolution	n_reads	n_on_ref	dominant_ref	ref_len	scope	mean_depth	breadth_obs	breadth_exp	breadth_ratio	evenness	dedup_fragments	median_identity	error_floor	frac_below_floor	bimodality	jitter_start	jitter_end	dup_frac	median_softclip
+260611-BC-NAS-P3	Rhinovirus A	enterovirus	target	species	24097	18780	ON311207.1	7141	full	8368.612	0.9672	1.0	0.967	0.688	1309	0.9632	0.9647	0.26	0.809	0.0	0.0	0.624	9
+260611-BC-NAS-P3	Rhinovirus B	enterovirus	target	species	3	2	MN212904.1	7221	full	0.632	0.4704	0.4686	1.004	0.832	2	0.965	0.9647	0.0	nan	0.0	0.0	0.0	1039
+260611-BC-NAS-P3	Rhinovirus C	enterovirus	target	species	3	3	MN369033.1	7120	full	1.001	0.5934	0.6324	0.938	0.872	3	0.952	0.9647	0.667	nan	0.0	0.0	0.0	99
